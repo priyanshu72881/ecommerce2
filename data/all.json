@@ -1,0 +1,31 @@
+[
+  { "id": 1, "name": "Men Slim Fit Blue Jeans", "category": "Jeans", "brand": "Levi's", "price": 2499, "stock": 40, "rating": 4.4, "image": "/images/jeans/jeans1.jpg" },
+  { "id": 2, "name": "Women Skinny Fit Black Jeans", "category": "Jeans", "brand": "Zara", "price": 2799, "stock": 30, "rating": 4.5, "image": "/images/jeans/jeans2.jpg" },
+  { "id": 3, "name": "Men Regular Fit Denim Jeans", "category": "Jeans", "brand": "Lee", "price": 2299, "stock": 45, "rating": 4.3, "image": "/images/jeans/jeans3.jpg" },
+  { "id": 4, "name": "Women Mom Fit Jeans", "category": "Jeans", "brand": "H&M", "price": 1999, "stock": 35, "rating": 4.2, "image": "/images/jeans/jeans4.jpg" },
+  { "id": 5, "name": "Men Tapered Fit Jeans", "category": "Jeans", "brand": "Wrangler", "price": 2599, "stock": 28, "rating": 4.4, "image": "/images/jeans/jeans5.jpg" },
+
+  { "id": 101, "name": "Men Running Shoes", "category": "Shoes", "brand": "Nike", "price": 3999, "stock": 25, "rating": 4.6, "image": "/images/shoes/shoe1.jpg" },
+  { "id": 102, "name": "Women Sports Shoes", "category": "Shoes", "brand": "Adidas", "price": 3799, "stock": 30, "rating": 4.5, "image": "/images/shoes/shoe2.jpg" },
+  { "id": 103, "name": "Men Casual Sneakers", "category": "Shoes", "brand": "Puma", "price": 2999, "stock": 42, "rating": 4.3, "image": "/images/shoes/shoe3.jpg" },
+  { "id": 104, "name": "Women Walking Shoes", "category": "Shoes", "brand": "Skechers", "price": 3499, "stock": 33, "rating": 4.4, "image": "/images/shoes/shoe4.jpg" },
+  { "id": 105, "name": "Men Formal Shoes", "category": "Shoes", "brand": "Clarks", "price": 4999, "stock": 20, "rating": 4.6, "image": "/images/shoes/shoe5.jpg" },
+
+  { "id": 201, "name": "Men Casual Shirt", "category": "Shirts", "brand": "Roadster", "price": 1499, "stock": 50, "rating": 4.2, "image": "/images/shirts/shirt1.jpg" },
+  { "id": 202, "name": "Men Formal White Shirt", "category": "Shirts", "brand": "Arrow", "price": 1899, "stock": 40, "rating": 4.5, "image": "/images/shirts/shirt2.jpg" },
+  { "id": 203, "name": "Women Denim Shirt", "category": "Shirts", "brand": "H&M", "price": 1999, "stock": 35, "rating": 4.3, "image": "/images/shirts/shirt3.jpg" },
+  { "id": 204, "name": "Men Checked Shirt", "category": "Shirts", "brand": "U.S. Polo", "price": 1699, "stock": 45, "rating": 4.1, "image": "/images/shirts/shirt4.jpg" },
+  { "id": 205, "name": "Women Oversized Shirt", "category": "Shirts", "brand": "Zara", "price": 2499, "stock": 28, "rating": 4.4, "image": "/images/shirts/shirt5.jpg" },
+
+  { "id": 301, "name": "Men Cotton T-Shirt", "category": "T-Shirts", "brand": "Roadster", "price": 799, "stock": 70, "rating": 4.2, "image": "/images/tshirts/tshirt1.jpg" },
+  { "id": 302, "name": "Men Graphic T-Shirt", "category": "T-Shirts", "brand": "HRX", "price": 999, "stock": 55, "rating": 4.4, "image": "/images/tshirts/tshirt2.jpg" },
+  { "id": 303, "name": "Women Crop T-Shirt", "category": "T-Shirts", "brand": "Forever 21", "price": 899, "stock": 48, "rating": 4.1, "image": "/images/tshirts/tshirt3.jpg" },
+  { "id": 304, "name": "Men Polo Neck T-Shirt", "category": "T-Shirts", "brand": "U.S. Polo", "price": 1299, "stock": 36, "rating": 4.5, "image": "/images/tshirts/tshirt4.jpg" },
+  { "id": 305, "name": "Women Basic T-Shirt", "category": "T-Shirts", "brand": "H&M", "price": 699, "stock": 80, "rating": 4.3, "image": "/images/tshirts/tshirt5.jpg" },
+
+  { "id": 401, "name": "Men Aviator Sunglasses", "category": "Sunglasses", "brand": "Ray-Ban", "price": 5999, "stock": 20, "rating": 4.7, "image": "/images/sunglasses/sunglass1.jpg" },
+  { "id": 402, "name": "Women Cat Eye Sunglasses", "category": "Sunglasses", "brand": "Vogue", "price": 3299, "stock": 30, "rating": 4.4, "image": "/images/sunglasses/sunglass2.jpg" },
+  { "id": 403, "name": "Unisex Round Sunglasses", "category": "Sunglasses", "brand": "Fastrack", "price": 1999, "stock": 45, "rating": 4.2, "image": "/images/sunglasses/sunglass3.jpg" },
+  { "id": 404, "name": "Men Sports Sunglasses", "category": "Sunglasses", "brand": "Oakley", "price": 7499, "stock": 15, "rating": 4.8, "image": "/images/sunglasses/sunglass4.jpg" },
+  { "id": 405, "name": "Women Oversized Sunglasses", "category": "Sunglasses", "brand": "Gucci", "price": 12999, "stock": 10, "rating": 4.7, "image": "/images/sunglasses/sunglass5.jpg" }
+]
